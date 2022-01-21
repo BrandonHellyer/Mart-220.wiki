@@ -1,0 +1,1 @@
+I was thinking for my project I would wanna try and make an art piece of a Rubik's Cube, I want it to have the colors reflecting off the around the Rubiks cube. I don't know if anyone will wanna work with me.
